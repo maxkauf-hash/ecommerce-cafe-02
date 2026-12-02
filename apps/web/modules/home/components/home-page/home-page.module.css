@@ -1,0 +1,11 @@
+.full {
+  width: 100%;
+  background-color: var(--cream);
+}
+
+.full > section, .centered {
+  padding: 60px 80px;
+  width: min(100%, 1440px);
+  margin: 0 auto;
+  height: fit-content;
+}

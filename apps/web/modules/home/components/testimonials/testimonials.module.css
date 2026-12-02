@@ -1,0 +1,114 @@
+.testimonials header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 32px;
+  margin-bottom: 40px;
+}
+
+.headerLeft {
+  max-width: 720px;
+}
+
+.headerLeft h2 {
+  margin: 0 0 8px;
+  font-family: "Playfair Display", Georgia, serif;
+  font-style: italic;
+  font-weight: 700;
+  font-size: clamp(1.9rem, 3.4vw, 2.85rem);
+  line-height: 1.15;
+  color: #231709;
+}
+
+.headerLeft p {
+  margin: 0;
+  font-size: 1rem;
+  color: #6f6860;
+}
+
+.headerRight {
+  text-align: right;
+  flex-shrink: 0;
+}
+
+.etoiles {
+  color: #a87e48;
+  font-size: 1rem;
+  letter-spacing: 0.14em;
+  line-height: 1;
+}
+
+.header-droite .etoiles {
+  display: block;
+  margin-bottom: 8px;
+}
+
+.note-avis {
+  margin: 0;
+  font-size: 0.95rem;
+  color: #231709;
+}
+
+.temoignages-grille {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.carte-avis {
+  display: flex;
+  flex-direction: column;
+  background-color: #ffffff;
+  border-radius: 20px;
+  padding: 32px;
+}
+
+.carte-top {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.badge-verifie {
+  font-size: 0.92rem;
+  font-weight: 500;
+  color: #7c9455; /* Vert olive doux assorti au badge de la 1re image */
+}
+
+.citation {
+  margin: 0 0 28px;
+  font-size: 1.02rem;
+  line-height: 1.55;
+  color: #231709;
+  flex-grow: 1; /* Pousse le bloc auteur en bas même si les textes ont des longueurs différentes */
+}
+
+/* Pied de carte : avatar + auteur */
+.auteur-bloc {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.avatar {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: center top; /* Garde les visages bien centrés */
+  flex-shrink: 0;
+}
+
+.auteur-nom {
+  margin: 0 0 2px;
+  font-size: 0.98rem;
+  font-weight: 700;
+  color: #231709;
+}
+
+.auteur-role {
+  margin: 0;
+  font-size: 0.9rem;
+  color: #6f6860;
+}

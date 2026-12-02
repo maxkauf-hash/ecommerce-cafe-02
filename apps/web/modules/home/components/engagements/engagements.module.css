@@ -1,0 +1,36 @@
+.grid {
+  height: 440px;
+  display: grid;
+  grid-template-columns: 1fr 608px;
+  gap: 100px;
+}
+
+.grid article {
+  display: flex;
+  padding: 10px;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-lg, 24px);
+  flex: 1 0 0;
+}
+
+.percentage {
+  color: var(--primary);
+  font-family: "Sansita One";
+  font-size: 24px;
+  font-style: normal;
+  font-weight: bold;
+  line-height: 125%;
+  letter-spacing: 0.24px;
+  text-transform: capitalize;
+}
+
+.label {
+  color: var(--text-muted, #6E655F);
+  font-family: Lexend;
+  font-size: 15px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+  letter-spacing: 0.15px;
+}

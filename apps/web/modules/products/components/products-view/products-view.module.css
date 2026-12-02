@@ -1,0 +1,8 @@
+.productsGrid {
+  width: min(100%, 1280px);
+  margin: 0 auto;
+  padding: 32px 0;
+  gap: 24px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+}

@@ -1,0 +1,15 @@
+.hero {
+  display: grid;
+  grid-template-columns: 536px 1fr;
+  gap: 100px;
+}
+
+.hero article {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  padding: 10px;
+  align-items: flex-start;
+  color: white;
+  flex: 1 0 0;
+}

@@ -1,0 +1,124 @@
+.h1 {
+  font-family: var(--font-sansita);
+  font-size: 56px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 110%;
+  letter-spacing: 0.56px;
+  font-style: italic;
+}
+
+.h2 {
+  font-family: var(--font-sansita);
+  font-size: 36px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 120%;
+  letter-spacing: 0.36px;
+  font-style: italic;
+}
+
+.h3 {
+  font-family: var(--font-sansita);
+  font-size: 24px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 125%;
+  letter-spacing: 0.24px;
+  font-style: italic;
+}
+
+.h4 {
+  font-family: var(--font-lexend);
+  font-size: 20px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 130%;
+  letter-spacing: 0.2px;
+}
+
+.bodyLarge {
+  font-family: var(--font-lexend);
+  font-size: 18px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+  letter-spacing: 0.18px;
+}
+
+.bodyBase {
+  font-family: var(--font-lexend);
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+  letter-spacing: 0.16px;
+}
+
+.bodySmall {
+  font-family: var(--font-lexend);
+  font-size: 15px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+  letter-spacing: 0.15px;
+}
+
+.bodyBold {
+  font-family: var(--font-lexend);
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: normal;
+  letter-spacing: 0.16px;
+}
+
+.bodyCaption {
+  font-family: var(--font-lexend);
+  font-size: 13px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 110%;
+  letter-spacing: 0.13px;
+  text-transform: capitalize;
+}
+
+.uiButton {
+  font-family: var(--font-lexend);
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: normal;
+  letter-spacing: 0.16px;
+  text-transform: capitalize;
+}
+
+.uiPrice {
+  font-family: var(--font-lexend);
+  font-size: 18px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+  letter-spacing: 0.18px;
+  text-transform: capitalize;
+}
+
+.uiCaption {
+  font-family: var(--font-lexend);
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+  letter-spacing: 0.14px;
+  text-transform: capitalize;
+}
+
+.uiBadge {
+  font-family: var(--font-lexend);
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+  letter-spacing: 0.12px;
+  text-transform: capitalize;
+}

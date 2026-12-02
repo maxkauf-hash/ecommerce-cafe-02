@@ -1,0 +1,30 @@
+.headerProducts {
+  width: min(100%, 1440px);
+  margin: 0 auto;
+  display: flex;
+  padding: 54px 80px;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+  align-self: stretch;
+}
+
+.headerProducts > :nth-child(1) {
+  color: var(--muted);
+  font-family: Lexend;
+  font-size: 15px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+  letter-spacing: 0.15px;
+}
+
+.headerProducts > :nth-child(3) {
+  color: var(--muted);
+  font-family: Lexend;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+  letter-spacing: 0.16px;
+}
