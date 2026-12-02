@@ -1,6 +1,6 @@
 import { and, eq } from 'drizzle-orm';
 import type { FastifyInstance } from 'fastify';
-import { media } from '../../cores/database/schema';
+import { media } from '../../cores/database/schema/media.js';
 
 export {
   createPresignedUpload,
